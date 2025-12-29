@@ -12,6 +12,36 @@
   --font-mono: var(--font-geist-mono);
 }
 
+/*
+  Brand eSchool (merah maroon sesuai dokumen)
+  Tailwind v4 akan membaca token --color-* menjadi class seperti:
+  bg-eschool-red, text-eschool-text-muted, border-eschool-border-soft, dst.
+*/
+@theme {
+  /* Brand */
+  --color-eschool-red: #7b0f23;
+  --color-eschool-red-dark: #5e0b1b;
+  --color-eschool-red-soft: #fdecef;
+  --color-eschool-red-badge: #f7c1c8;
+  --color-eschool-red-badge-text: #7b0f23;
+
+  /* Surfaces */
+  --color-eschool-sidebar-bg: #ffffff;
+  --color-eschool-page-bg: #f7f4f5;
+  --color-eschool-input-bg: #fbf7f8;
+
+  /* Borders */
+  --color-eschool-border-soft: #e8dadd;
+
+  /* Text */
+  --color-eschool-text-main: #2b2b2b;
+  --color-eschool-text-muted: #6b6b6b;
+
+  /* Tables */
+  --color-eschool-table-header: #7b0f23;
+  --color-eschool-row-hover: #fdf2f4;
+}
+
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
